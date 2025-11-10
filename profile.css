@@ -1,0 +1,331 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    height: 9vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+.companyinfo{
+    height: 54px;
+    width: 160px;
+    display: flex;
+    margin-left: 15px;
+}
+.cm-name{
+    font-size: 3.2rem
+}
+.logo{
+    border-radius: 50%;
+    width: 60px;
+}
+.hed-icons{
+    display: flex;
+    gap: 10px;
+    margin-right: 15px;
+}
+.hed-icons i{
+    font-size: 35px;
+}
+.footerbar{
+    width: 100%;
+    height: 10vh;
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+}
+.footerbar a{
+    font-size: 35px;
+    color: inherit;
+}
+.sidebar{
+  width: 270px;
+  height: 100%;
+  position: fixed;
+  top: 0px;
+  border-right: 1px solid gray;
+}
+.sid-companyinfo {
+   width: 160px;
+    height: 55px;
+    display: flex;
+    margin: 40px 0px 0px 20px;            
+}
+.sidebarlogo{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin-top: 8px;
+}
+.sid-cm-name{
+    font-size: 50px;
+}
+.sidebaricons{
+  margin:40px 0px 0px 20px ;
+  font-size: 22px;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.sidebaricons i{
+   font-size: 25px;
+   margin-right: 10px;
+}
+.messageopation{
+    width: 250px;
+    height: 70px;
+    position: fixed;
+    bottom: 60px;
+    right: 10px;
+    border-radius: 59px;
+    border: 1px solid gray;
+    background-color: white;
+}
+.rightsidebaricons i{
+   font-size: 30px;
+   margin-left: 5px;
+}
+.rightsidebarimg{
+    border-radius: 50%;
+    border: 4px solid red;
+    position: relative;
+    top: 10px;
+    left: 149px;
+    height: 50px;
+    width: 50px;
+}
+.rightsidebarimg1{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    border: 4px solid red;
+    position: relative;
+    top: 10px;
+    left: 60px;
+}
+.userprofileinfo{
+    margin-top: 85px;
+    height: 30vh;
+    width: 100%;
+    display: flex;
+}
+.profileimg {
+    border-radius: 50%;
+    width: 135px;
+    height: 135px;
+    margin: 30px 0px 0px 10px;
+    border: 4px solid #a61515;
+}
+.userprofile {
+    height: 30vh;
+    width: 37%;
+}
+.name{
+    font-size: 25px;
+    margin: 10px 0px 0px 35px
+}
+.userinfo{
+    height: 30vh;
+    width: 65%;
+}
+.profilename{
+    font-size: 35px;
+    margin-left: 10px;
+}
+.stats {
+    margin: 40px 0px 0px 10px;
+    font-size: 18px;
+}
+.stats p{
+    display: inline-grid;
+    margin-right: 15px;
+}
+.profileedit{
+    width: 220px;
+    height: 43px;
+    margin: 50px 0px 0px 10px;
+}
+.edit{
+    width: 100px;
+    height: 40px;
+    font-size: 16px;
+
+}
+.achive{
+    width: 100px;
+    height: 40px;
+    margin-left: 10px;
+    font-size: 16px;
+}
+.posts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5px;
+  padding: 30px;
+}
+
+.post img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+
+
+
+@media(max-width:479px){
+    .sidebar,.messageopation{
+        display: none;
+    }
+}
+@media(min-width:480px) and  (max-width:768px){
+    .sidebar,.messageopation{
+        display: none;
+    }
+    .userprofileinfo{
+        margin-top: 95px;
+    }
+    .profileimg {
+        height: 215px;
+        width: 215px;
+    }
+    .name {
+        font-size: 35px;
+        margin: 10px 0px 0px 55px;
+    }
+    .stats {
+        margin: 50px 0px 0px 10px;
+        font-size: 35px;
+    }
+    .profileedit {
+        width: 400px;
+        height: 65px;
+        margin: 60px 0px 0px 10px;
+    }
+    .edit {
+        width: 185px;
+        height: 60px;
+        font-size: 25px;
+    }
+    .achive {
+       width: 185px;
+       height: 60px;
+       margin-left: 15px;
+       font-size: 25px;
+    }
+    .posts{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media(min-width:769px) and  (max-width:1024px){
+    .sidebar,.messageopation{
+        display: none;
+    }
+    .userprofileinfo{
+        margin-top: 130px;
+    }
+    .profileimg {
+        height: 300px;
+        width: 300px;
+    }
+    .name {
+        font-size: 45px;
+        margin: 10px 0px 0px 75px;
+    }
+    .profilename {
+    font-size: 50px;
+    }
+    .stats {
+        margin: 70px 0px 0px 10px;
+        font-size: 40px;
+    }
+    .profileedit {
+        width: 470px;
+        height: 90px;
+        margin: 85px 0px 0px 10px;
+    }
+    .edit {
+        width: 220px;
+        height: 80px;
+        font-size: 35px;
+    }
+    .achive {
+       width: 220px;
+       height: 80px;
+       margin-left: 15px;
+       font-size: 35px;
+    }
+    .posts{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media(min-width:1025px){
+    .header,.footerbar{
+        display: none;
+    }
+    .userprofileinfo {
+        margin: 0px 0px 0px 270px;
+        height: 45vh;
+        width: 70%;
+    }
+    .userprofile {
+        height: 45vh;
+    }
+    .profileimg {
+        height: 195px;
+        width: 195px;
+        margin: 5px 0px 0px 45px;
+    }
+    .name {
+        font-size: 30px;
+        margin: 1px 0px 0px 90px;
+    }
+    .userinfo {
+       height: 45vh;
+    }
+    .stats {
+        margin: 45px 0px 0px 10px;
+        font-size: 25px;
+    }
+    .profilename {
+        font-size: 26px;
+        margin-left: 10px;
+    }
+    .profileedit {
+        width: 305px;
+        height: 50px;
+        margin: 55px 0px 0px 10px;
+    }
+    .edit {
+        width: 130px;
+        height: 45px;
+        font-size: 15px;
+    }
+    .achive {
+        width: 130px;
+        height: 45px;
+        margin-left: 35px;
+        font-size: 15px;
+    }
+    .posts{
+        grid-template-columns: repeat(4, 1fr);
+        padding: 75px 0px 0px 300px;
+    }
+}
